@@ -1,0 +1,27 @@
+# Hyper Cobalt: Electric blue and warm amber over flat black. Generated; do not edit.
+background = #000000
+foreground = #F0F5FF
+cursor-color = #3D7DFF
+cursor-text = #000000
+selection-background = #10295E
+selection-foreground = #F0F5FF
+
+palette = 0=#000000
+palette = 1=#FF5160
+palette = 2=#3FCB86
+palette = 3=#EBC04A
+palette = 4=#5A8FFF
+palette = 5=#B57BFF
+palette = 6=#36C5E8
+palette = 7=#C5CFE3
+palette = 8=#747D92
+palette = 9=#FF8A93
+palette = 10=#85F0B5
+palette = 11=#FFDC85
+palette = 12=#97BBFF
+palette = 13=#D5B0FF
+palette = 14=#86E6FF
+palette = 15=#F0F5FF
+
+# The animated background; the installer puts the shader here.
+custom-shader = ~/.config/ghostty/shaders/hyper-cobalt.glsl

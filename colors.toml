@@ -1,0 +1,36 @@
+# hyper-cobalt: Electric blue and warm amber over flat black. Generated from share/hyper-themes/palettes/hyper-cobalt.toml; do not edit.
+mode = "dark"
+
+accent = "#3D7DFF"
+selection = "#10295E"
+muted = "#747D92"
+
+background = "#000000"
+dark_background = "#000000"
+darker_background = "#000000"
+lighter_background = "#12161F"
+
+foreground = "#C5CFE3"
+dark_foreground = "#707A90"
+light_foreground = "#D9E1F0"
+bright_foreground = "#F0F5FF"
+
+red = "#FF5160"
+yellow = "#EBC04A"
+orange = "#FFB454"
+green = "#3FCB86"
+cyan = "#36C5E8"
+blue = "#5A8FFF"
+magenta = "#B57BFF"
+brown = "#A5824B"
+
+bright_red = "#FF8A93"
+bright_yellow = "#FFDC85"
+bright_green = "#85F0B5"
+bright_cyan = "#86E6FF"
+bright_blue = "#97BBFF"
+bright_magenta = "#D5B0FF"
+
+# Focused windows glow in the theme's two colours; unfocused ones stay dark grey.
+hyprland_active_border = "rgba(3d7dffee) rgba(ffb454ee) 45deg"
+hyprland_inactive_border = "rgba(333333aa)"
